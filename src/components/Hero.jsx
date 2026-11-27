@@ -1,6 +1,6 @@
 function Hero() {
     return (
-      <section className="px-10 py-24 text-center bg-orange-50">
+      <section id="home" className="px-10 py-24 text-center bg-orange-50">
         <h2 className="text-4xl font-bold text-gray-800 mb-5">
           Manage Your Tasks,{' '}
           <span className="text-orange-500">Achieve More.</span>

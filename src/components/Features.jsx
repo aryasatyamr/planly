@@ -19,7 +19,7 @@ const features = [
   
   function Features() {
     return (
-      <section className="px-10 py-16 bg-orange-50">
+      <section id="features" className="px-10 py-16 bg-orange-50">
         <div className="text-center mb-10">
           <h2 className="text-3xl font-bold text-gray-800 mb-3">
             Our <span className="text-orange-500">Features</span>

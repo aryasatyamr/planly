@@ -1,6 +1,6 @@
 function About() {
     return (
-      <section className="px-10 py-16 text-center bg-white">
+      <section id="about" className="px-10 py-16 text-center bg-white">
         <h2 className="text-3xl font-bold text-gray-800 mb-5">
           About <span className="text-orange-500">Planly</span>
         </h2>
